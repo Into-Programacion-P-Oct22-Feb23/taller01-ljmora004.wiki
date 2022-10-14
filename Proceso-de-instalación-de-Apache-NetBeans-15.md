@@ -29,3 +29,17 @@
 
 ![image](https://user-images.githubusercontent.com/115653442/195942116-b3fcb846-aa6f-4bc3-8a51-1d75e596142b.png)
 
+10. Verificamos que funcione con la opción de Java que deseemos y hacemos clic en **Next**.
+
+![image](https://user-images.githubusercontent.com/115653442/195942690-47e46bd6-c352-47c6-a019-32d318a62d33.png)
+
+11. Aplastamos en el botón **Install**.
+
+![image](https://user-images.githubusercontent.com/115653442/195942986-3fbfca06-d103-4ac3-b168-bbdb33b2ab75.png)
+
+12. Una vez finalizada la instalación hacemos clic en el botón **Finish**.
+
+![image](https://user-images.githubusercontent.com/115653442/195943350-12a07eba-1202-4036-ad43-cf8272479b38.png)
+
+13. Apache NetBeans 15 se ha instalado.
+
